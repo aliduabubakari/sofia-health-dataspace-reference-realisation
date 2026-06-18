@@ -1,0 +1,10 @@
+table: raw_municipality_records
+columns:
+  - child_id
+  - age_years
+  - district
+  - full_address
+  - kindergarten
+  - enrollment_month
+  - special_program
+

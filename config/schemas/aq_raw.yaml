@@ -1,0 +1,8 @@
+table: raw_aq_measurements
+columns:
+  - provider_station_id
+  - district
+  - timestamp
+  - pollutant
+  - value
+  - source

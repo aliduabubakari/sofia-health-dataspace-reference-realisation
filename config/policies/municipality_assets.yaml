@@ -1,0 +1,17 @@
+assets:
+  municipality_research_asset:
+    access_tier: research
+    allowed_roles:
+      - research_consumer
+    allowed_purposes:
+      - approved_research
+    delivery_mode: consumer_workspace_copy
+    query_mode: analyst_sql
+  municipality_reporting_asset:
+    access_tier: reporting
+    allowed_roles:
+      - reporting_consumer
+    allowed_purposes:
+      - operational_reporting
+    delivery_mode: consumer_workspace_copy
+    query_mode: llm_assisted_sql

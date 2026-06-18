@@ -1,0 +1,4 @@
+consumer_id: consumer_research_demo
+consumer_role: research_consumer
+allowed_purposes:
+  - approved_research

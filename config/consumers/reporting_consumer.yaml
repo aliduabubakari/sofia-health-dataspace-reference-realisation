@@ -1,0 +1,4 @@
+consumer_id: consumer_reporting_demo
+consumer_role: reporting_consumer
+allowed_purposes:
+  - operational_reporting

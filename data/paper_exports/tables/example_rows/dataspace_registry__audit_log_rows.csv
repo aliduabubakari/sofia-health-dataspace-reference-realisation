@@ -1,0 +1,6 @@
+event_id,event_type,entity_name,details
+1,access_requested,municipality_reporting_asset,request_id=1; consumer_id=consumer_reporting_demo; consumer_role=reporting_consumer; purpose=operational_reporting; status=APPROVED; reason=policy_match:municipality_assets.yaml:reporting_consumer.yaml
+2,contract_issued,municipality_reporting_asset,request_id=1; consumer_id=consumer_reporting_demo; grant_status=GRANTED
+3,access_requested,aq_reporting_asset,request_id=2; consumer_id=consumer_reporting_demo; consumer_role=reporting_consumer; purpose=operational_reporting; status=APPROVED; reason=policy_match:aq_assets.yaml:reporting_consumer.yaml
+4,contract_issued,aq_reporting_asset,request_id=2; consumer_id=consumer_reporting_demo; grant_status=GRANTED
+5,asset_materialized,municipality_reporting_asset,contract_id=1; consumer_id=consumer_reporting_demo; target_table=municipality_reporting_asset; query_mode=llm_assisted_sql
